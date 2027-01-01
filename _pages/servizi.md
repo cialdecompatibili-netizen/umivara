@@ -1,24 +1,25 @@
 ---
 layout: single
-title: "Servizi"
+title: "Prodotti"
 permalink: /servizi/
 ref: servizi
 author_profile: false
 toc: false
-seo_description: "I nostri servizi."
 ---
 
-Una frase che presenta i servizi. Il prezzo e le condizioni si indicano solo se sono reali.
+## Concimi organici
 
-## Primo servizio
-Descrizione del primo servizio: cosa include e per chi è.
+Nutrono la pianta e arricchiscono il terreno di sostanza organica.
 
-## Secondo servizio
-Descrizione del secondo servizio.
+## Concimi minerali
 
-## Come si svolge un incarico
-1. **Primo passo**: descrizione.
-2. **Secondo passo**: descrizione.
-3. **Terzo passo**: descrizione.
+Azoto, fosforo e potassio nel rapporto adatto alla coltura.
 
-[Contattaci]({{ '/contatti/' | relative_url }}){: .btn .btn--primary}
+## Substrati e terricci
+
+Per semina, rinvaso, orto in vaso e piante acidofile.
+
+## Ammendanti
+
+Migliorano struttura, drenaggio e ritenzione idrica del suolo.
+

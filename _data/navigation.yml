@@ -10,7 +10,7 @@
 main:
   - title: "Home"
     url: /
-  - title: "Servizi"
+  - title: "Prodotti"
     url: /servizi/
   - title: "Blog"
     url: /blog/
