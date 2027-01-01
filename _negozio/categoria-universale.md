@@ -3,8 +3,6 @@ layout: negozio-categoria
 title: "Universale"
 cid: universale
 permalink: /negozio/categoria/universale/
-description: "Per rinvasi di piante da interno e da balcone."
+description: "Per rinvasi in casa e sul balcone."
 ref: shop-cat-universale
 ---
-
-Per rinvasi di piante da interno e da balcone.

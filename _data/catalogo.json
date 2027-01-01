@@ -2,118 +2,85 @@
   "_nota": "Catalogo dello shop (serve solo con ecommerce: true in _config.yml). Prezzi in CENTESIMI. Ogni prodotto/categoria ha anche una pagina in _negozio/ (layout negozio-prodotto con pid=<id>, negozio-categoria con cid=<id>). L'id categoria e' riservato. tipo: digitale (niente spedizione) o fisico. visibile:false nasconde senza cancellare. TRADUZIONI: ogni categoria/prodotto puo' avere \"tr\": {\"en\": {\"nome\": \"...\", \"descrizione\": \"...\", \"descrizione_completa\": \"...\"}}; campo mancante = si usa l'italiano.",
   "categorie": [
     {
-      "nome": "Concimi per orto",
+      "nome": "Concimi",
+      "id": "concimi",
+      "icona": "🌿",
+      "descrizione": "Nutrizione scelta in base alla pianta da coltivare."
+    },
+    {
+      "nome": "Universali",
+      "id": "universali",
+      "icona": "🌿",
+      "descrizione": "Per le piante da casa, balcone e giardino.",
+      "genitore": "concimi"
+    },
+    {
+      "nome": "Orto e frutta",
       "id": "orto",
-      "icona": "🍅",
-      "descrizione": "Ogni ortaggio ha esigenze diverse nelle varie fasi di crescita."
+      "icona": "🌿",
+      "descrizione": "Per ortaggi, fragole e alberi da frutto.",
+      "genitore": "concimi"
     },
     {
-      "nome": "Pomodori e peperoni",
-      "id": "pomodori-peperoni",
-      "icona": "🍅",
-      "descrizione": "In fioritura e fruttificazione serve più potassio; il calcio aiuta a prevenire il marciume apicale.",
-      "genitore": "orto"
-    },
-    {
-      "nome": "Ortaggi a foglia",
-      "id": "ortaggi-foglia",
-      "icona": "🍅",
-      "descrizione": "Lattuga, spinaci e bietole richiedono soprattutto azoto, senza eccessi prima della raccolta.",
-      "genitore": "orto"
-    },
-    {
-      "nome": "Aromatiche",
+      "nome": "Aromatiche e peperoncini",
       "id": "aromatiche",
-      "icona": "🍅",
-      "descrizione": "Basilico, rosmarino e salvia vogliono concimazioni leggere e terreno drenante.",
-      "genitore": "orto"
-    },
-    {
-      "nome": "Fragole e piccoli frutti",
-      "id": "fragole",
-      "icona": "🍅",
-      "descrizione": "Potassio per i frutti; il mirtillo richiede terreno acido.",
-      "genitore": "orto"
-    },
-    {
-      "nome": "Concimi per specie",
-      "id": "piante",
-      "icona": "🌸",
-      "descrizione": "Formule pensate per le esigenze di ogni gruppo di piante."
-    },
-    {
-      "nome": "Orchidee",
-      "id": "orchidee",
-      "icona": "🌸",
-      "descrizione": "Radici delicate: concime a bassa salinità, in dose leggera e su substrato già umido.",
-      "genitore": "piante"
+      "icona": "🌿",
+      "descrizione": "Nutrimento per erbe aromatiche e peperoncini.",
+      "genitore": "concimi"
     },
     {
       "nome": "Agrumi",
       "id": "agrumi",
-      "icona": "🌸",
-      "descrizione": "Limoni e aranci hanno bisogno di azoto, ferro e magnesio; le foglie gialle possono segnalare una carenza.",
-      "genitore": "piante"
+      "icona": "🌿",
+      "descrizione": "Azoto, ferro e magnesio per limoni e aranci.",
+      "genitore": "concimi"
+    },
+    {
+      "nome": "Orchidee",
+      "id": "orchidee",
+      "icona": "🌿",
+      "descrizione": "Dosi leggere e bassa salinità per radici delicate.",
+      "genitore": "concimi"
     },
     {
       "nome": "Acidofile",
       "id": "acidofile",
-      "icona": "🌸",
-      "descrizione": "Azalee, camelie, rododendri e ortensie preferiscono un pH acido.",
-      "genitore": "piante"
-    },
-    {
-      "nome": "Piante grasse",
-      "id": "grasse",
-      "icona": "🌸",
-      "descrizione": "Poco azoto e concimazioni rade, solo nel periodo di crescita.",
-      "genitore": "piante"
+      "icona": "🌿",
+      "descrizione": "Per azalee, camelie, ortensie e mirtilli.",
+      "genitore": "concimi"
     },
     {
       "nome": "Rose e piante fiorite",
       "id": "rose-fiorite",
-      "icona": "🌸",
-      "descrizione": "Fosforo e potassio sostengono radici e fioritura.",
-      "genitore": "piante"
+      "icona": "🌿",
+      "descrizione": "Fosforo e potassio per radici e fioritura.",
+      "genitore": "concimi"
     },
     {
-      "nome": "Prato",
-      "id": "prato",
-      "icona": "🌱",
-      "descrizione": "La concimazione del prato cambia con la stagione."
+      "nome": "Piante verdi",
+      "id": "piante-verdi",
+      "icona": "🌿",
+      "descrizione": "Più azoto per lo sviluppo delle foglie.",
+      "genitore": "concimi"
     },
     {
-      "nome": "Semina e rigenerazione",
-      "id": "prato-semina",
-      "icona": "🌱",
-      "descrizione": "Più fosforo per favorire le radici giovani.",
-      "genitore": "prato"
-    },
-    {
-      "nome": "Primavera ed estate",
-      "id": "prato-primavera",
-      "icona": "🌱",
-      "descrizione": "Azoto a cessione graduale per colore e ricrescita.",
-      "genitore": "prato"
-    },
-    {
-      "nome": "Autunno",
-      "id": "prato-autunno",
-      "icona": "🌱",
-      "descrizione": "Più potassio per affrontare il freddo.",
-      "genitore": "prato"
+      "nome": "Cactus e piante grasse",
+      "id": "grasse",
+      "icona": "🌿",
+      "descrizione": "Poco azoto, solo nel periodo di crescita.",
+      "genitore": "concimi"
     },
     {
       "nome": "Terricci e substrati",
       "id": "terricci",
       "icona": "🪴",
-      "descrizione": "Il substrato giusto regola acqua, aria e nutrimento alle radici."
+      "descrizione": "Il substrato regola acqua, aria e nutrimento alle radici."
     },
     {
       "nome": "Universale",
       "id": "universale",
       "icona": "🪴",
-      "descrizione": "Per rinvasi di piante da interno e da balcone.",
+      "descrizione": "Per rinvasi in casa e sul balcone.",
       "genitore": "terricci"
     },
     {
@@ -124,59 +91,127 @@
       "genitore": "terricci"
     },
     {
-      "nome": "Per orchidee",
-      "id": "substrato-orchidee",
-      "icona": "🪴",
-      "descrizione": "A base di corteccia, molto arioso: le radici non devono restare zuppe.",
-      "genitore": "terricci"
-    },
-    {
-      "nome": "Per acidofile",
-      "id": "substrato-acidofile",
-      "icona": "🪴",
-      "descrizione": "Con pH acido per azalee, camelie e mirtilli.",
-      "genitore": "terricci"
-    },
-    {
-      "nome": "Per agrumi e cactacee",
+      "nome": "Agrumi",
       "id": "substrato-agrumi",
       "icona": "🪴",
-      "descrizione": "Miscele drenanti che evitano ristagni.",
+      "descrizione": "Drenante, per limoni e aranci in vaso.",
       "genitore": "terricci"
     },
     {
-      "nome": "Compost e ammendanti",
-      "id": "compost",
+      "nome": "Orchidee",
+      "id": "substrato-orchidee",
+      "icona": "🪴",
+      "descrizione": "A base di corteccia, molto arioso.",
+      "genitore": "terricci"
+    },
+    {
+      "nome": "Acidofile",
+      "id": "substrato-acidofile",
+      "icona": "🪴",
+      "descrizione": "A pH acido.",
+      "genitore": "terricci"
+    },
+    {
+      "nome": "Piante grasse",
+      "id": "substrato-grasse",
+      "icona": "🪴",
+      "descrizione": "Con inerti, per evitare ristagni.",
+      "genitore": "terricci"
+    },
+    {
+      "nome": "Bonsai",
+      "id": "substrato-bonsai",
+      "icona": "🪴",
+      "descrizione": "Granulare e drenante.",
+      "genitore": "terricci"
+    },
+    {
+      "nome": "Prato",
+      "id": "prato",
+      "icona": "🌱",
+      "descrizione": "Semi e concimi secondo la stagione."
+    },
+    {
+      "nome": "Semi per prato",
+      "id": "semi-prato",
+      "icona": "🌱",
+      "descrizione": "Miscugli per semina e rigenerazione.",
+      "genitore": "prato"
+    },
+    {
+      "nome": "Concime starter",
+      "id": "prato-semina",
+      "icona": "🌱",
+      "descrizione": "Più fosforo per le radici giovani.",
+      "genitore": "prato"
+    },
+    {
+      "nome": "Primavera ed estate",
+      "id": "prato-primavera",
+      "icona": "🌱",
+      "descrizione": "Azoto a cessione graduale.",
+      "genitore": "prato"
+    },
+    {
+      "nome": "Autunno",
+      "id": "prato-autunno",
+      "icona": "🌱",
+      "descrizione": "Più potassio in vista del freddo.",
+      "genitore": "prato"
+    },
+    {
+      "nome": "Bio e ammendanti",
+      "id": "ammendanti",
       "icona": "♻️",
-      "descrizione": "Migliorano struttura e fertilità del terreno."
+      "descrizione": "Sostanza organica per migliorare il terreno."
     },
     {
       "nome": "Compost",
       "id": "compost-organico",
       "icona": "♻️",
-      "descrizione": "Materiale organico decomposto che aggiunge sostanza organica al suolo.",
-      "genitore": "compost"
+      "descrizione": "Materiale organico decomposto.",
+      "genitore": "ammendanti"
     },
     {
       "nome": "Humus di lombrico",
       "id": "humus",
       "icona": "♻️",
-      "descrizione": "Ammendante fine, adatto anche a vasi e semine.",
-      "genitore": "compost"
+      "descrizione": "Fine, adatto anche a vasi e semine.",
+      "genitore": "ammendanti"
     },
     {
       "nome": "Stallatico",
       "id": "stallatico",
       "icona": "♻️",
-      "descrizione": "Letame maturo, di solito in pellet, da interrare prima di piantare.",
-      "genitore": "compost"
+      "descrizione": "Letame maturo, spesso in pellet.",
+      "genitore": "ammendanti"
     },
     {
-      "nome": "Perlite, pomice e argilla",
-      "id": "inerti",
-      "icona": "♻️",
-      "descrizione": "Aumentano drenaggio e aerazione delle miscele.",
-      "genitore": "compost"
+      "nome": "Pacciamanti e inerti",
+      "id": "pacciamatura",
+      "icona": "🪨",
+      "descrizione": "Per coprire il suolo e alleggerire i substrati."
+    },
+    {
+      "nome": "Cortecce",
+      "id": "cortecce",
+      "icona": "🪨",
+      "descrizione": "Trattengono l'umidità e frenano le infestanti.",
+      "genitore": "pacciamatura"
+    },
+    {
+      "nome": "Perlite e pomice",
+      "id": "perlite-pomice",
+      "icona": "🪨",
+      "descrizione": "Aumentano aerazione e drenaggio.",
+      "genitore": "pacciamatura"
+    },
+    {
+      "nome": "Argilla espansa",
+      "id": "argilla-espansa",
+      "icona": "🪨",
+      "descrizione": "Drenaggio sul fondo dei vasi.",
+      "genitore": "pacciamatura"
     }
   ],
   "prodotti": []

@@ -3,8 +3,6 @@ layout: negozio-categoria
 title: "Orchidee"
 cid: orchidee
 permalink: /negozio/categoria/orchidee/
-description: "Radici delicate: concime a bassa salinità, in dose leggera e su substrato già umido."
+description: "Dosi leggere e bassa salinità per radici delicate."
 ref: shop-cat-orchidee
 ---
-
-Radici delicate: concime a bassa salinità, in dose leggera e su substrato già umido.

@@ -1,10 +1,8 @@
 ---
 layout: negozio-categoria
-title: "Per orchidee"
+title: "Orchidee"
 cid: substrato-orchidee
 permalink: /negozio/categoria/substrato-orchidee/
-description: "A base di corteccia, molto arioso: le radici non devono restare zuppe."
+description: "A base di corteccia, molto arioso."
 ref: shop-cat-substrato-orchidee
 ---
-
-A base di corteccia, molto arioso: le radici non devono restare zuppe.

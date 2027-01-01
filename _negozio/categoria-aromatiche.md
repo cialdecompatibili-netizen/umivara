@@ -1,10 +1,8 @@
 ---
 layout: negozio-categoria
-title: "Aromatiche"
+title: "Aromatiche e peperoncini"
 cid: aromatiche
 permalink: /negozio/categoria/aromatiche/
-description: "Basilico, rosmarino e salvia vogliono concimazioni leggere e terreno drenante."
+description: "Nutrimento per erbe aromatiche e peperoncini."
 ref: shop-cat-aromatiche
 ---
-
-Basilico, rosmarino e salvia vogliono concimazioni leggere e terreno drenante.

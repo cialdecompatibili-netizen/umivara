@@ -3,8 +3,6 @@ layout: negozio-categoria
 title: "Agrumi"
 cid: agrumi
 permalink: /negozio/categoria/agrumi/
-description: "Limoni e aranci hanno bisogno di azoto, ferro e magnesio; le foglie gialle possono segnalare una carenza."
+description: "Azoto, ferro e magnesio per limoni e aranci."
 ref: shop-cat-agrumi
 ---
-
-Limoni e aranci hanno bisogno di azoto, ferro e magnesio; le foglie gialle possono segnalare una carenza.

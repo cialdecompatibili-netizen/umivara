@@ -1,10 +1,8 @@
 ---
 layout: negozio-categoria
-title: "Per acidofile"
+title: "Acidofile"
 cid: substrato-acidofile
 permalink: /negozio/categoria/substrato-acidofile/
-description: "Con pH acido per azalee, camelie e mirtilli."
+description: "A pH acido."
 ref: shop-cat-substrato-acidofile
 ---
-
-Con pH acido per azalee, camelie e mirtilli.

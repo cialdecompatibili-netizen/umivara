@@ -1,10 +1,8 @@
 ---
 layout: negozio-categoria
-title: "Piante grasse"
+title: "Cactus e piante grasse"
 cid: grasse
 permalink: /negozio/categoria/grasse/
-description: "Poco azoto e concimazioni rade, solo nel periodo di crescita."
+description: "Poco azoto, solo nel periodo di crescita."
 ref: shop-cat-grasse
 ---
-
-Poco azoto e concimazioni rade, solo nel periodo di crescita.

@@ -1,22 +1,22 @@
 [
   {
-    "nome": "Concimi per orto",
-    "slug": "orto"
-  },
-  {
-    "nome": "Concimi per specie",
-    "slug": "piante"
-  },
-  {
-    "nome": "Prato",
-    "slug": "prato"
+    "nome": "Concimi",
+    "slug": "concimi"
   },
   {
     "nome": "Terricci e substrati",
     "slug": "terricci"
   },
   {
-    "nome": "Compost e ammendanti",
-    "slug": "compost"
+    "nome": "Prato",
+    "slug": "prato"
+  },
+  {
+    "nome": "Bio e ammendanti",
+    "slug": "ammendanti"
+  },
+  {
+    "nome": "Pacciamanti e inerti",
+    "slug": "pacciamatura"
   }
 ]

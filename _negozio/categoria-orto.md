@@ -1,10 +1,8 @@
 ---
 layout: negozio-categoria
-title: "Concimi per orto"
+title: "Orto e frutta"
 cid: orto
 permalink: /negozio/categoria/orto/
-description: "Ogni ortaggio ha esigenze diverse nelle varie fasi di crescita."
+description: "Per ortaggi, fragole e alberi da frutto."
 ref: shop-cat-orto
 ---
-
-Ogni ortaggio ha esigenze diverse nelle varie fasi di crescita.

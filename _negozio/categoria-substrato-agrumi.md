@@ -1,10 +1,8 @@
 ---
 layout: negozio-categoria
-title: "Per agrumi e cactacee"
+title: "Agrumi"
 cid: substrato-agrumi
 permalink: /negozio/categoria/substrato-agrumi/
-description: "Miscele drenanti che evitano ristagni."
+description: "Drenante, per limoni e aranci in vaso."
 ref: shop-cat-substrato-agrumi
 ---
-
-Miscele drenanti che evitano ristagni.
