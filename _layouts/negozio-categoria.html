@@ -22,6 +22,7 @@ Le classi nz-* e i testi italiani dentro elementi nz-* sono tradotti da shop-i18
 {%- assign nz_ids_a = nz_ids | split: ',' -%}
 <div id="negozio" data-tracker="{{ site.ordini.tracker }}" data-worker="">
 <nav class="nz-brd" aria-label="Percorso"><a href="{{ nz_u_shop }}">Negozio</a>{% if nz_pad %} &rsaquo; <a href="{% include shop-url.html k="cat" id=nz_pad.id %}">{{ nz_pad.tr[page.lang].nome | default: nz_pad.nome }}</a>{% endif %} &rsaquo; <span>{{ nz_k.tr[page.lang].nome | default: nz_k.nome }}</span></nav>
+{% if nz_k.descrizione %}<p>{{ nz_k.descrizione }}</p>{% endif %}
 <div class="nz-pills"><a class="nz-cpill" href="{{ nz_u_shop }}">Tutti</a>
 {%- for c in site.data.catalogo.categorie -%}
 {%- unless c.genitore -%}

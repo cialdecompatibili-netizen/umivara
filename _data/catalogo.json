@@ -2,35 +2,182 @@
   "_nota": "Catalogo dello shop (serve solo con ecommerce: true in _config.yml). Prezzi in CENTESIMI. Ogni prodotto/categoria ha anche una pagina in _negozio/ (layout negozio-prodotto con pid=<id>, negozio-categoria con cid=<id>). L'id categoria e' riservato. tipo: digitale (niente spedizione) o fisico. visibile:false nasconde senza cancellare. TRADUZIONI: ogni categoria/prodotto puo' avere \"tr\": {\"en\": {\"nome\": \"...\", \"descrizione\": \"...\", \"descrizione_completa\": \"...\"}}; campo mancante = si usa l'italiano.",
   "categorie": [
     {
-      "nome": "Esempio",
-      "id": "esempio",
-      "icona": "🛍️",
-      "tr": {
-        "en": {
-          "nome": "Example"
-        }
-      }
+      "nome": "Concimi per orto",
+      "id": "orto",
+      "icona": "🍅",
+      "descrizione": "Ogni ortaggio ha esigenze diverse nelle varie fasi di crescita."
+    },
+    {
+      "nome": "Pomodori e peperoni",
+      "id": "pomodori-peperoni",
+      "icona": "🍅",
+      "descrizione": "In fioritura e fruttificazione serve più potassio; il calcio aiuta a prevenire il marciume apicale.",
+      "genitore": "orto"
+    },
+    {
+      "nome": "Ortaggi a foglia",
+      "id": "ortaggi-foglia",
+      "icona": "🍅",
+      "descrizione": "Lattuga, spinaci e bietole richiedono soprattutto azoto, senza eccessi prima della raccolta.",
+      "genitore": "orto"
+    },
+    {
+      "nome": "Aromatiche",
+      "id": "aromatiche",
+      "icona": "🍅",
+      "descrizione": "Basilico, rosmarino e salvia vogliono concimazioni leggere e terreno drenante.",
+      "genitore": "orto"
+    },
+    {
+      "nome": "Fragole e piccoli frutti",
+      "id": "fragole",
+      "icona": "🍅",
+      "descrizione": "Potassio per i frutti; il mirtillo richiede terreno acido.",
+      "genitore": "orto"
+    },
+    {
+      "nome": "Concimi per specie",
+      "id": "piante",
+      "icona": "🌸",
+      "descrizione": "Formule pensate per le esigenze di ogni gruppo di piante."
+    },
+    {
+      "nome": "Orchidee",
+      "id": "orchidee",
+      "icona": "🌸",
+      "descrizione": "Radici delicate: concime a bassa salinità, in dose leggera e su substrato già umido.",
+      "genitore": "piante"
+    },
+    {
+      "nome": "Agrumi",
+      "id": "agrumi",
+      "icona": "🌸",
+      "descrizione": "Limoni e aranci hanno bisogno di azoto, ferro e magnesio; le foglie gialle possono segnalare una carenza.",
+      "genitore": "piante"
+    },
+    {
+      "nome": "Acidofile",
+      "id": "acidofile",
+      "icona": "🌸",
+      "descrizione": "Azalee, camelie, rododendri e ortensie preferiscono un pH acido.",
+      "genitore": "piante"
+    },
+    {
+      "nome": "Piante grasse",
+      "id": "grasse",
+      "icona": "🌸",
+      "descrizione": "Poco azoto e concimazioni rade, solo nel periodo di crescita.",
+      "genitore": "piante"
+    },
+    {
+      "nome": "Rose e piante fiorite",
+      "id": "rose-fiorite",
+      "icona": "🌸",
+      "descrizione": "Fosforo e potassio sostengono radici e fioritura.",
+      "genitore": "piante"
+    },
+    {
+      "nome": "Prato",
+      "id": "prato",
+      "icona": "🌱",
+      "descrizione": "La concimazione del prato cambia con la stagione."
+    },
+    {
+      "nome": "Semina e rigenerazione",
+      "id": "prato-semina",
+      "icona": "🌱",
+      "descrizione": "Più fosforo per favorire le radici giovani.",
+      "genitore": "prato"
+    },
+    {
+      "nome": "Primavera ed estate",
+      "id": "prato-primavera",
+      "icona": "🌱",
+      "descrizione": "Azoto a cessione graduale per colore e ricrescita.",
+      "genitore": "prato"
+    },
+    {
+      "nome": "Autunno",
+      "id": "prato-autunno",
+      "icona": "🌱",
+      "descrizione": "Più potassio per affrontare il freddo.",
+      "genitore": "prato"
+    },
+    {
+      "nome": "Terricci e substrati",
+      "id": "terricci",
+      "icona": "🪴",
+      "descrizione": "Il substrato giusto regola acqua, aria e nutrimento alle radici."
+    },
+    {
+      "nome": "Universale",
+      "id": "universale",
+      "icona": "🪴",
+      "descrizione": "Per rinvasi di piante da interno e da balcone.",
+      "genitore": "terricci"
+    },
+    {
+      "nome": "Semina e orto",
+      "id": "semina",
+      "icona": "🪴",
+      "descrizione": "Fine e soffice per germinazione e trapianto.",
+      "genitore": "terricci"
+    },
+    {
+      "nome": "Per orchidee",
+      "id": "substrato-orchidee",
+      "icona": "🪴",
+      "descrizione": "A base di corteccia, molto arioso: le radici non devono restare zuppe.",
+      "genitore": "terricci"
+    },
+    {
+      "nome": "Per acidofile",
+      "id": "substrato-acidofile",
+      "icona": "🪴",
+      "descrizione": "Con pH acido per azalee, camelie e mirtilli.",
+      "genitore": "terricci"
+    },
+    {
+      "nome": "Per agrumi e cactacee",
+      "id": "substrato-agrumi",
+      "icona": "🪴",
+      "descrizione": "Miscele drenanti che evitano ristagni.",
+      "genitore": "terricci"
+    },
+    {
+      "nome": "Compost e ammendanti",
+      "id": "compost",
+      "icona": "♻️",
+      "descrizione": "Migliorano struttura e fertilità del terreno."
+    },
+    {
+      "nome": "Compost",
+      "id": "compost-organico",
+      "icona": "♻️",
+      "descrizione": "Materiale organico decomposto che aggiunge sostanza organica al suolo.",
+      "genitore": "compost"
+    },
+    {
+      "nome": "Humus di lombrico",
+      "id": "humus",
+      "icona": "♻️",
+      "descrizione": "Ammendante fine, adatto anche a vasi e semine.",
+      "genitore": "compost"
+    },
+    {
+      "nome": "Stallatico",
+      "id": "stallatico",
+      "icona": "♻️",
+      "descrizione": "Letame maturo, di solito in pellet, da interrare prima di piantare.",
+      "genitore": "compost"
+    },
+    {
+      "nome": "Perlite, pomice e argilla",
+      "id": "inerti",
+      "icona": "♻️",
+      "descrizione": "Aumentano drenaggio e aerazione delle miscele.",
+      "genitore": "compost"
     }
   ],
-  "prodotti": [
-    {
-      "tipo": "digitale",
-      "id": "prodotto-esempio",
-      "nome": "Prodotto di esempio",
-      "categoria": "esempio",
-      "prezzo_centesimi": 1000,
-      "descrizione": "Descrizione breve del prodotto di esempio.",
-      "descrizione_completa": "Descrizione completa del prodotto.\nOgni riga diventa un paragrafo.",
-      "immagine": "",
-      "icona": "🛍️",
-      "visibile": true,
-      "tr": {
-        "en": {
-          "nome": "Example product",
-          "descrizione": "Short description of the example product.",
-          "descrizione_completa": "Full description of the product.\nEach line becomes a paragraph."
-        }
-      }
-    }
-  ]
+  "prodotti": []
 }

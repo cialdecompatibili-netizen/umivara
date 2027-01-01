@@ -1,6 +1,13 @@
-# Voci del dropdown Shop nella navbar
-# Editabile dall'admin — si riflette automaticamente sul sito
-
-categories: []
+categories:
+  - title: "Concimi per orto"
+    url: /negozio/categoria/orto/
+  - title: "Concimi per specie"
+    url: /negozio/categoria/piante/
+  - title: "Prato"
+    url: /negozio/categoria/prato/
+  - title: "Terricci e substrati"
+    url: /negozio/categoria/terricci/
+  - title: "Compost e ammendanti"
+    url: /negozio/categoria/compost/
 
 featured: []

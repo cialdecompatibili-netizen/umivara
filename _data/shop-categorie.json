@@ -1,6 +1,22 @@
 [
   {
-    "nome": "esempio",
-    "slug": "esempio"
+    "nome": "Concimi per orto",
+    "slug": "orto"
+  },
+  {
+    "nome": "Concimi per specie",
+    "slug": "piante"
+  },
+  {
+    "nome": "Prato",
+    "slug": "prato"
+  },
+  {
+    "nome": "Terricci e substrati",
+    "slug": "terricci"
+  },
+  {
+    "nome": "Compost e ammendanti",
+    "slug": "compost"
   }
 ]
