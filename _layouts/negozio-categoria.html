@@ -31,6 +31,7 @@ Le classi nz-* e i testi italiani dentro elementi nz-* sono tradotti da shop-i18
 {%- endfor %}
 </div>
 {%- if nz_figli.size > 0 %}
+<hr class="nz-hr">
 <div class="nz-pills nz-sub">
 {%- for c in nz_figli %}
 <a class="nz-cpill" href="{% include shop-url.html k="cat" id=c.id %}">{{ c.icona }} {{ c.tr[page.lang].nome | default: c.nome }}</a>
@@ -38,6 +39,7 @@ Le classi nz-* e i testi italiani dentro elementi nz-* sono tradotti da shop-i18
 </div>
 {%- elsif nz_pad %}
 {%- assign nz_fr = site.data.catalogo.categorie | where: 'genitore', nz_pad.id %}
+<hr class="nz-hr">
 <div class="nz-pills nz-sub">
 {%- for c in nz_fr %}
 <a class="nz-cpill{% if c.id == nz_k.id %} on{% endif %}" href="{% include shop-url.html k="cat" id=c.id %}">{{ c.icona }} {{ c.tr[page.lang].nome | default: c.nome }}</a>
